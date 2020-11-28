@@ -7,8 +7,6 @@ Welcome to the server wiki!
 1. 깃헙 (깃헙에 있는 위키, 그룹 생성, 레포 생성)
 2. 깃헙 Actions
 3. 메일 노티
-	하원호: las@magical.dev
-	양정윤: orange881217@gmail.com
 
 개발
 
